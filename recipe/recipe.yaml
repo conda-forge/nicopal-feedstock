@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.0.1"
 
 package:
   name: nicopal
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/n/nicopal/nicopal-${{ version }}.tar.gz
-  sha256: 3314afd4464affe60da1936a209613e0c717989061313a937caca6c72fc0de57
+  sha256: 1123f47ffbefb45ef07b062b652f6c976d18410dedf2f41073c06ca8d390db5e
 
 build:
   number: 0
